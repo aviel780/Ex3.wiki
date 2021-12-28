@@ -5,7 +5,7 @@ The following project is the fourth project of our course and represents a 'tran
 
 **Here you can find the following information:**
 
-* GUI examples
-* Classes and methods description
-* Run time comparison report between JAVA and PYTHON
-* How to run the project on your own computer
+* GUI Examples
+* Classes And Methods Description
+* Run Time Comparison Report Between JAVA And PYTHON
+* How To Run The Project On Your Own Computer
