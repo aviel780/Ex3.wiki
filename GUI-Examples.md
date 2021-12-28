@@ -1,6 +1,4 @@
-A0:
-
-A1:
+A1: ![Image](blob:https://web.whatsapp.com/fc87f909-7aff-49f4-9bde-e6359b1df500)
 
 A2:
 
