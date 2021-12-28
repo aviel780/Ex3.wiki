@@ -1,6 +1,6 @@
 This class represents the edges between two vertices (nodes) , source and destinations, in the graph.
 
-* __init__ - cnstructor
+* __init__ - constructor
 * getSrc
 * setSrc
 * getDest
