@@ -35,17 +35,19 @@ This class represents the vertices.
 * setInfo - Sets the vertex information
 * setTag - Sets the vertex tag
 * setPos - Sets the vertex position
-* _repr_ - 
-* _lt_ - 
-* _le_ - 
-* _eq_ - 
-* _ne_ - 
-* _gt_ - 
-* _ge_ - 
+
+The following methods helps us sort the queue, in order to make comparations between Nodes objects, during the dijkstra algorithm:
+* _repr_ 
+* _lt_ 
+* _le_ 
+* _eq_ 
+* _ne_ 
+* _gt_ 
+* _ge_ 
 
 # **DiGraph**
 
-The class represents 
+The class represents the graph
 
 **Attributes:**
 * nodes
@@ -76,7 +78,7 @@ The class represents
 
 # **GraphAlgo**
 
-This class represents the graph
+This class represents the algorithms
 
 **Attributes:**
 * graph
