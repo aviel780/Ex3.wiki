@@ -68,7 +68,7 @@ The class represents
              Returns True if the edge was added successfully, False o.w
 * add_node - Adds a node to the graph
              Returns True if the node was added successfully, False o.w
-* getnode - 
+* getnode - Returns a node
 * remove_node - Removes a node from the graph
                 Returns True if the node was removed successfully, False o.w
 * remove_edge - Removes an edge from the graph
@@ -89,7 +89,7 @@ This class represents the graph
 * Dijkstra - The algorithm returns the shortest paths from a node to all the other nodes.
 
 For more information:  https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm 
-* reset - 
+* reset - Resents the graph
 * shortest_path - Returns the shortest path from node id1 to node id2 using Dijkstra's Algorithm
 * shortest_path_dist - 
 * TSP - Finds the shortest path that visits all the nodes in the list
