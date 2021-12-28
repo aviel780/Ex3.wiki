@@ -5,3 +5,5 @@ Java:
 
 
 Python:
+
+![image2](https://github.com/aviel780/Ex3/blob/master/comp_python/image.jpeg)
