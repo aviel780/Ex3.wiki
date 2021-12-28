@@ -1,9 +1,12 @@
-in the main.py: go to main and create a AlgoGraph on this way:
+In the main.py, go to the main and create a GraphAlgo.
 
-g_algo = GraphAlgo()
+
+Instructions: 
+
+graph = GraphAlgo()
 
 file = '../data/A5.json' (enter a jason file you wuold like to load)
 
-g_algo.load_from_json(file)
+graph.load_from_json(file)
 
-g_algo.plot_graph
+graph.plot_graph
