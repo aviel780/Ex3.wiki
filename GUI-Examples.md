@@ -1,6 +1,6 @@
-A0: ![image]("C:\Users\chenl\OneDrive\chen\Desktop\wiki images\A0.png")
+A0: ![]("C:\Users\aviel\OneDrive\Desktop\WhatsApp Image 2021-12-28 at 15.49.34.jpeg")
 
-A1: ![Image](blob:https://web.whatsapp.com/fc87f909-7aff-49f4-9bde-e6359b1df500)
+A1:
 
 A2:
 
